@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xpyry confidentialité</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal document, calm and exact
+   IDEA a well-set legal notice from a small app maker
+   PICTURE a summary panel: what stays on the phone vs. what Google receives
+   COLOUR white ground, near-black ink, Xpyry blue #1F3BD6, alarm red only on the badge
+   TYPE Inter 800 titles, Inter 400 body
+   LAYOUT single column up to 760px; summary panel two columns, stacked under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0c10);--ink:light-dark(#101218,#f2f3f6);--muted:light-dark(#5d6373,#9ca2b3);--line:light-dark(#e2e4ea,#272a33);--blue:light-dark(#1f3bd6,#7b8cff);--soft:light-dark(#f3f4f7,#17191f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
+.logo{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,#3355ff,#1a2fb8);display:grid;place-items:center}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.05;letter-spacing:-.02em;margin:28px 0 8px;text-wrap:balance}
+.date{color:var(--muted);margin:0}
+.sum{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:32px 0 8px}
+.box{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px}
+.box h2{font-size:16px;margin:0 0 8px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:4px 0}
+.box.keep h2{color:var(--blue)}
+h2.s{font-size:22px;line-height:1.2;margin:40px 0 8px;letter-spacing:-.01em}
+p,li{max-width:68ch}
+a{color:var(--blue)}
+code{overflow-wrap:anywhere}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:600px){.sum{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <span class="logo" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24"><path d="M7.5 15V10.5a4.5 4.5 0 0 1 9 0V15l1.4 1.4H6.1z" fill="#fff"/><path d="M10.6 17.6a1.4 1.4 0 0 0 2.8 0z" fill="#fff"/><circle cx="16.5" cy="7.5" r="2.4" fill="#E5331B" stroke="#fff" stroke-width=".9"/></svg>
+    </span>
+    Xpyry
+  </div>
+
+  <h1>Politique de confidentialité</h1>
+  <p class="date">En vigueur depuis le 5 décembre 2026</p>
+
+  <div class="sum">
+    <section class="box keep">
+      <h2>Reste sur votre téléphone</h2>
+      <ul>
+        <li>Vos abonnements, prix, dates et notes</li>
+        <li>Vos essais gratuits et leurs alarmes</li>
+        <li>Vos réglages</li>
+      </ul>
+    </section>
+    <section class="box">
+      <h2>Reçu par Google (publicité)</h2>
+      <ul>
+        <li>Identifiant publicitaire de l'appareil</li>
+        <li>Adresse IP et pays approximatif</li>
+        <li>Données techniques et d'affichage des pubs</li>
+      </ul>
+    </section>
+  </div>
+
+  <h2 class="s">Qui est responsable de l'application</h2>
+  <p>Xpyry est éditée par Zaxion, développeur indépendant. Pour toute question sur vos données : <a href="mailto:zaxionapp@gmail.com">zaxionapp@gmail.com</a> (zaxionapp@gmail.com).</p>
+
+  <h2 class="s">Vos abonnements ne quittent jamais votre téléphone</h2>
+  <p>Xpyry fonctionne sans compte, sans serveur et sans connexion bancaire. Les abonnements, essais gratuits, prix, dates, notes et liens de résiliation que vous saisissez sont enregistrés uniquement dans la mémoire de votre appareil. Nous n'y avons pas accès et ils ne sont transmis à personne, ni à nous, ni à la régie publicitaire.</p>
+  <p>Les alarmes et rappels sont des notifications programmées localement par votre téléphone. Aucun serveur de notification n'est utilisé.</p>
+  <p>La fonction « Exporter mes données » produit un texte que vous seul choisissez de partager. Le bouton « Résilier » ouvre une page web externe (App Store, Google Play, site du service ou recherche) dans votre navigateur ; Xpyry ne transmet rien à ces sites.</p>
+
+  <h2 class="s">Publicité</h2>
+  <p>Xpyry est gratuite grâce à la publicité fournie par Google AdMob. Les annonces affichées sont <strong>non personnalisées</strong> : Xpyry ne demande pas à Google de construire un profil publicitaire et ne vous suit pas d'une application à l'autre.</p>
+  <p>Pour afficher une annonce, mesurer son affichage et lutter contre la fraude, le kit de Google peut collecter l'identifiant publicitaire de l'appareil, l'adresse IP (utilisée pour estimer un pays ou une région), des informations techniques sur l'appareil et des données d'interaction avec les annonces. Ces données sont traitées par Google selon ses propres règles : <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a> et <a href="https://policies.google.com/technologies/partner-sites">utilisation des données par Google sur les applications partenaires</a>.</p>
+  <p>Dans l'Union européenne, un formulaire de consentement de Google s'affiche au premier lancement. Vous pouvez modifier votre choix à tout moment dans <strong>Réglages → Mes choix de confidentialité</strong>. Vous pouvez aussi réinitialiser ou supprimer l'identifiant publicitaire dans les réglages de votre téléphone.</p>
+
+  <h2 class="s">Ce que nous ne faisons pas</h2>
+  <ul>
+    <li>Aucune création de compte, aucun e-mail ni numéro de téléphone demandé</li>
+    <li>Aucun accès à vos comptes bancaires ou à vos comptes de services</li>
+    <li>Aucun outil d'analyse d'audience ni de suivi en dehors de la publicité décrite ci-dessus</li>
+    <li>Aucune vente de données</li>
+  </ul>
+
+  <h2 class="s">Durée de conservation et suppression</h2>
+  <p>Vos données restent sur votre téléphone tant que vous les gardez. Vous pouvez tout supprimer à tout moment avec <strong>Réglages → Tout effacer</strong>, ou en désinstallant l'application.</p>
+
+  <h2 class="s">Vos droits</h2>
+  <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Comme nous ne détenons aucune donnée vous concernant, ces droits s'exercent directement dans l'application pour vos abonnements, et auprès de Google pour les données publicitaires. Vous pouvez aussi nous écrire à l'adresse ci-dessus, ou adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+
+  <h2 class="s">Enfants</h2>
+  <p>Xpyry n'est pas destinée aux enfants de moins de 13 ans.</p>
+
+  <h2 class="s">Modifications</h2>
+  <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+
+  <footer>Xpyry · Politique de confidentialité · 5 décembre 2026</footer>
+</main>
+</body>
+</html>
