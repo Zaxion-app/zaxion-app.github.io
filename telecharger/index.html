@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zaxion – Coach sportif & muscu</title>
-<meta name="description" content="Coach sportif gratuit : programme de musculation à la maison ou en salle, HIIT en option. Sans compte, sans données perso.">
+<meta name="description" content="Coach sportif gratuit sur Android et iPhone : programme de musculation à la maison ou en salle, adapté à ton sport, HIIT en option. Sans compte.">
 <style>
   :root { --bg:#05070d; --card:#0f1626; --fg:#eef2f8; --muted:#9aa6b8; --blue:#3b82f6; --red:#ef4444; }
   * { box-sizing:border-box; }
@@ -21,7 +21,8 @@
   .btn { display:block; padding:17px 20px; border-radius:999px; background:var(--blue); color:#05070d; font-weight:700;
           font-size:1.1rem; text-decoration:none; box-shadow:0 8px 26px rgba(59,130,246,.45); }
   .btn:active { transform:scale(.98); }
-  .soon { display:block; margin-top:12px; padding:15px 20px; border-radius:999px; border:1px solid #2a3a5c; color:var(--muted); }
+  .btn + .btn { margin-top:12px; }
+  .btn.ios { background:#eef2f8; box-shadow:0 8px 26px rgba(238,242,248,.18); }
   .help { color:var(--muted); font-size:.85rem; margin:18px 0 0; }
   footer { margin-top:34px; color:var(--muted); font-size:.8rem; }
   footer a { color:var(--muted); }
@@ -36,12 +37,21 @@
     <li>Musculation à la maison ou en salle</li>
     <li>HIIT en option</li>
     <li>Charges et repos ajustés à chaque séance</li>
-    <li>Gratuit, sans compte, sans données perso</li>
+    <li>Gratuit, sans compte : tes séances restent sur ton téléphone</li>
   </ul>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=com.zaxion.app">Télécharger sur Google Play</a>
-  <span class="soon">Bientôt sur l'App Store</span>
+  <div id="stores">
+    <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.zaxion.app">Télécharger sur Google Play</a>
+    <a class="btn ios" id="ios" href="https://apps.apple.com/fr/app/id6837978066">Télécharger sur l'App Store</a>
+  </div>
   <p class="help">Le bouton ne fait rien ? Touche ⋮ en haut à droite, puis « Ouvrir dans le navigateur ».</p>
   <footer>Contact : <a href="mailto:zaxion.app@gmail.com">zaxion.app@gmail.com</a></footer>
 </main>
+<script>
+  // Sur iPhone et iPad, le bouton App Store passe en premier. Aucun suivi, aucun cookie.
+  if (/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent) && "ontouchend" in document) {
+    var s = document.getElementById("stores");
+    s.insertBefore(document.getElementById("ios"), document.getElementById("android"));
+  }
+</script>
 </body>
 </html>
